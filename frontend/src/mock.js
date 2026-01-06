@@ -1,14 +1,15 @@
-// Mock data for Spider-Man Portfolio
+// Real data for Amit Lulla's Portfolio
 
 export const personalInfo = {
-  name: "Miles Morales",
-  title: "Generative AI Developer",
+  name: "Amit Lulla",
+  title: "Senior Generative AI Developer",
   tagline: "Weaving the Future with AI",
-  bio: "Just like Spider-Man learned to embrace his powers, I've embraced the transformative potential of Generative AI. By day, I'm a software engineer building scalable systems. By night, I explore the multiverse of Large Language Models, Diffusion Models, and Neural Networks.",
-  email: "miles.morales@spidey.ai",
-  github: "https://github.com/milesmorales",
-  linkedin: "https://linkedin.com/in/milesmorales",
-  location: "Brooklyn, NY"
+  bio: "Innovative Senior Generative AI Developer with 3.5+ years of experience in backend development and LLM integration. Expert in building conversational agents, designing RAG workflows, and deploying scalable Python applications. Just like Spider-Man learned to embrace his powers, I've embraced the transformative potential of Generative AI.",
+  email: "tech.dev.amit@gmail.com",
+  github: "https://github.com/tech-dev-amit/tech-dev-amit",
+  linkedin: "https://www.linkedin.com/in/amit-lulla-techgenius",
+  phone: "+91 8459140840",
+  location: "Nashik, Maharashtra, India"
 };
 
 export const skills = [
