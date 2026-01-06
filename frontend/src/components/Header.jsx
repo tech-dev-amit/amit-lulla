@@ -42,7 +42,7 @@ const Header = () => {
             style={{ fontFamily: 'Bangers, cursive', letterSpacing: '0.1em' }}
             whileHover={{ scale: 1.05 }}
           >
-            <span className="text-red-600">SPIDER</span>-AI
+            <span className="text-red-600">AMIT</span> LULLA
           </motion.a>
 
           {/* Desktop Navigation */}
