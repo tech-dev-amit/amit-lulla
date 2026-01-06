@@ -14,15 +14,17 @@ export const personalInfo = {
 
 export const skills = [
   { name: "Python", level: 95, icon: "Code2" },
-  { name: "PyTorch", level: 90, icon: "Flame" },
-  { name: "Large Language Models", level: 88, icon: "Brain" },
-  { name: "Diffusion Models", level: 85, icon: "Sparkles" },
-  { name: "Transformers", level: 92, icon: "Zap" },
-  { name: "TensorFlow", level: 80, icon: "Cpu" },
-  { name: "LangChain", level: 87, icon: "Link" },
+  { name: "LangChain", level: 92, icon: "Link" },
+  { name: "LLMs (GPT-4, Gemini, Claude)", level: 90, icon: "Brain" },
+  { name: "RAG Workflows", level: 88, icon: "Sparkles" },
+  { name: "Django", level: 85, icon: "Server" },
+  { name: "Node.js & Express.js", level: 82, icon: "Zap" },
+  { name: "NLP (Spacy, NLTK)", level: 87, icon: "MessageSquare" },
   { name: "Vector Databases", level: 83, icon: "Database" },
-  { name: "MLOps", level: 78, icon: "Settings" },
-  { name: "React", level: 85, icon: "Layers" }
+  { name: "Docker", level: 80, icon: "Package" },
+  { name: "AWS Lambda", level: 78, icon: "Cloud" },
+  { name: "SQL (MySQL)", level: 85, icon: "Layers" },
+  { name: "Prompt Engineering", level: 90, icon: "Wand2" }
 ];
 
 export const projects = [
