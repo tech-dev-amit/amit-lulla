@@ -93,35 +93,35 @@ export const projects = [
 export const certificates = [
   {
     id: 1,
-    title: "Deep Learning Specialization",
-    issuer: "DeepLearning.AI",
+    title: "CS50's Introduction to AI with Python",
+    issuer: "Harvard University (HarvardX)",
     date: "2024",
     image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=400&fit=crop",
-    credentialUrl: "https://coursera.org/verify/SPIDER123"
+    credentialUrl: "https://courses.edx.org/certificates/d55e8b88e27b4a9dba846148c8399d4a"
   },
   {
     id: 2,
-    title: "Advanced NLP with Transformers",
-    issuer: "Hugging Face",
+    title: "LangChain Essentials",
+    issuer: "LangChain Academy",
     date: "2024",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop",
-    credentialUrl: "https://huggingface.co/verify/MILES456"
+    credentialUrl: "https://academy.langchain.com/certificates/cv93zgd97t"
   },
   {
     id: 3,
-    title: "Generative AI with LLMs",
-    issuer: "AWS",
-    date: "2025",
+    title: "Introduction to Docker and Containers",
+    issuer: "Pearson (Coursera)",
+    date: "2024",
     image: "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&h=400&fit=crop",
-    credentialUrl: "https://aws.amazon.com/verify/GEN789"
+    credentialUrl: "https://www.coursera.org/account/accomplishments/verify/W5ZNKUL9EO48"
   },
   {
     id: 4,
-    title: "MLOps Engineering",
-    issuer: "Google Cloud",
-    date: "2025",
+    title: "Salesforce Platform Developer [Level 1]",
+    issuer: "Salesforce",
+    date: "2023",
     image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
-    credentialUrl: "https://cloud.google.com/verify/MLOPS321"
+    credentialUrl: "https://www.salesforce.com"
   }
 ];
 
