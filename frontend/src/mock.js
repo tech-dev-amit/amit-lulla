@@ -128,41 +128,27 @@ export const certificates = [
 export const experience = [
   {
     id: 1,
-    title: "Senior AI Engineer",
-    company: "Oscorp Industries",
-    period: "2024 - Present",
-    description: "Leading the development of next-generation AI models for biotechnology research. Building LLM-powered research assistants.",
-    skills: ["GPT-4", "PyTorch", "LangChain"]
+    title: "Senior Generative AI Developer",
+    company: "Integrately.com",
+    period: "Apr 2022 - Present",
+    description: "Led end-to-end development of AutoTester AI using LangChain and LLM agents. Integrated multiple GenAI models (Gemini, OpenAI, Claude) into Apper.io. Designed optimized RAG pipelines for automated data collection and SEO content generation.",
+    skills: ["LangChain", "LLM Agents", "RAG", "Python", "Django"]
   },
   {
     id: 2,
-    title: "Machine Learning Engineer",
-    company: "Stark Industries",
-    period: "2023 - 2024",
-    description: "Developed computer vision models for advanced robotics. Implemented real-time object detection systems.",
-    skills: ["TensorFlow", "YOLO", "OpenCV"]
-  },
-  {
-    id: 3,
-    title: "AI Research Intern",
-    company: "Brooklyn Visions Academy",
-    period: "2022 - 2023",
-    description: "Researched neural network architectures for educational applications. Published paper on attention mechanisms.",
-    skills: ["Python", "Research", "PyTorch"]
+    title: "Freelance Generative AI Consultant",
+    company: "Dreamwares.com",
+    period: "2024 - Present",
+    description: "Consulted on architecture of AI-driven solutions, assisting clients in implementing NLP pipelines and integrating Generative AI into existing backend systems. Engineered custom prompts and workflows to improve model output accuracy.",
+    skills: ["AI Architecture", "NLP", "Prompt Engineering", "Consulting"]
   }
 ];
 
 export const education = [
   {
-    degree: "M.S. in Artificial Intelligence",
-    school: "MIT",
-    year: "2023",
-    focus: "Deep Learning & Generative Models"
-  },
-  {
-    degree: "B.S. in Computer Science",
-    school: "Brooklyn Visions Academy",
+    degree: "Bachelor's in Computer Application",
+    school: "Pratap College Amalner",
     year: "2021",
-    focus: "Machine Learning & Algorithms"
+    focus: "Computer Science & Programming"
   }
 ];
