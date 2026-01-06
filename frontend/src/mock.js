@@ -30,66 +30,63 @@ export const skills = [
 export const projects = [
   {
     id: 1,
-    title: "Spider-Verse Text Generator",
-    description: "Fine-tuned GPT model to generate comic book narratives in the style of Spider-Man comics. Trained on 50+ years of Spider-Man stories.",
-    technologies: ["GPT-4", "PyTorch", "HuggingFace"],
-    image: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&h=600&fit=crop",
-    category: "NLP",
+    title: "AutoTester AI",
+    description: "No-code automation platform utilizing LangChain and LLM agents to interpret user intents and execute complex testing workflows. Revolutionary approach to software testing.",
+    technologies: ["LangChain", "LLM Agents", "Python", "Automation"],
+    image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=600&fit=crop",
+    category: "AI Automation",
     aiGenerated: true,
-    github: "https://github.com/milesmorales/spiderverse-textgen",
-    demo: "https://spiderverse-textgen.demo"
+    demo: "https://autotester.ai"
   },
   {
     id: 2,
-    title: "Web-Slinger Vision AI",
-    description: "Computer vision model that detects optimal web-shooting trajectories. Uses YOLO and custom physics simulation.",
-    technologies: ["YOLO v8", "OpenCV", "TensorFlow"],
-    image: "https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=800&h=600&fit=crop",
-    category: "Computer Vision",
+    title: "Apper.io AI Integration",
+    description: "Integrated multiple GenAI models (Google Gemini, OpenAI, Claude) enhancing platform with conversational capabilities and automated content generation features.",
+    technologies: ["GPT-4", "Gemini", "Claude", "LangChain"],
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop",
+    category: "Multi-Model AI",
     aiGenerated: true,
-    github: "https://github.com/milesmorales/webslinger-vision"
+    demo: "https://apper.io"
   },
   {
     id: 3,
-    title: "Multiverse Image Diffusion",
-    description: "Stable Diffusion model fine-tuned on Spider-Verse art style. Creates stunning comic-style artwork with halftone patterns.",
-    technologies: ["Stable Diffusion", "LoRA", "Gradio"],
-    image: "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?w=800&h=600&fit=crop",
-    category: "Generative Art",
-    aiGenerated: true,
-    demo: "https://multiverse-diffusion.demo"
-  },
-  {
-    id: 4,
-    title: "Spider-Sense Anomaly Detector",
-    description: "Real-time anomaly detection system for network security. Predicts threats before they happen, just like Spider-Sense.",
-    technologies: ["Transformers", "LSTM", "Python"],
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop",
-    category: "ML/Security",
-    aiGenerated: false,
-    github: "https://github.com/milesmorales/spidersense-detector"
-  },
-  {
-    id: 5,
-    title: "Neural Web RAG System",
-    description: "Retrieval-Augmented Generation system for AI documentation. Uses vector embeddings to create a neural web of knowledge.",
-    technologies: ["LangChain", "ChromaDB", "OpenAI"],
+    title: "RAG Pipeline System",
+    description: "Designed and optimized Retrieval-Augmented Generation pipelines to automate data collection and SEO content generation, significantly reducing manual documentation efforts.",
+    technologies: ["RAG", "Vector DB", "Python", "NLP"],
     image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&h=600&fit=crop",
     category: "RAG Systems",
     aiGenerated: true,
-    github: "https://github.com/milesmorales/neural-web-rag",
-    demo: "https://neural-web.demo"
+    github: "https://github.com/tech-dev-amit"
+  },
+  {
+    id: 4,
+    title: "AI Customer Support Chatbot",
+    description: "NLP-driven chatbot using Python and Django to automate customer interactions. Utilized intent detection to reduce response times and improve user satisfaction.",
+    technologies: ["Python", "Django", "NLP", "Intent Detection"],
+    image: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&h=600&fit=crop",
+    category: "Chatbots",
+    aiGenerated: true,
+    github: "https://github.com/tech-dev-amit"
+  },
+  {
+    id: 5,
+    title: "AI Image Recognition System",
+    description: "Computer vision system for e-commerce product tagging using Python, TensorFlow, and OpenCV. Improved categorization accuracy and streamlined inventory management.",
+    technologies: ["TensorFlow", "OpenCV", "Python", "Computer Vision"],
+    image: "https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=800&h=600&fit=crop",
+    category: "Computer Vision",
+    aiGenerated: true,
+    github: "https://github.com/tech-dev-amit"
   },
   {
     id: 6,
-    title: "Venom Chatbot Assistant",
-    description: "Conversational AI assistant with memory and context awareness. Sometimes helpful, sometimes chaotic - just like Venom.",
-    technologies: ["GPT-4", "LangChain", "FastAPI"],
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop",
-    category: "Chatbots",
+    title: "Video & Doc Generator",
+    description: "AI-powered platform that generates help guide videos and SEO documentation automatically, improving user engagement and reducing support ticket volume.",
+    technologies: ["Python", "AI", "Automation", "SEO"],
+    image: "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?w=800&h=600&fit=crop",
+    category: "Content Generation",
     aiGenerated: true,
-    github: "https://github.com/milesmorales/venom-chatbot",
-    demo: "https://venom-chat.demo"
+    github: "https://github.com/tech-dev-amit"
   }
 ];
 
