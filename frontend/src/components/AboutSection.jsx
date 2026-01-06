@@ -32,11 +32,11 @@ const AboutSection = () => {
               <div className="absolute top-0 right-0 w-32 h-32 bg-red-600 opacity-10 rounded-full -mr-16 -mt-16" />
               <Code2 className="text-red-600 mb-4" size={48} />
               <h3 className="text-2xl font-bold text-white mb-4" style={{ fontFamily: 'Bangers, cursive' }}>
-                BY DAY: DEVELOPER
+                BACKEND EXPERT
               </h3>
               <p className="text-gray-300 leading-relaxed" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                Building scalable systems, architecting robust applications, and solving complex engineering challenges.
-                My code powers real-world solutions that impact thousands of users.
+                Building scalable systems with Python, Django, and Node.js. Architecting robust applications 
+                and solving complex engineering challenges. My code powers real-world solutions with 3.5+ years of experience.
               </p>
             </motion.div>
 
@@ -51,11 +51,11 @@ const AboutSection = () => {
               <div className="absolute top-0 left-0 w-32 h-32 bg-blue-500 opacity-10 rounded-full -ml-16 -mt-16" />
               <Sparkles className="text-blue-500 mb-4" size={48} />
               <h3 className="text-2xl font-bold text-white mb-4" style={{ fontFamily: 'Bangers, cursive' }}>
-                BY NIGHT: AI EXPLORER
+                GENERATIVE AI PIONEER
               </h3>
               <p className="text-gray-300 leading-relaxed" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                Diving deep into the multiverse of Large Language Models, Diffusion Models, and Neural Networks.
-                Pushing the boundaries of what's possible with Generative AI.
+                Mastering LangChain, RAG workflows, and LLM integration. Building conversational agents 
+                and designing intelligent systems with GPT-4, Gemini, and Claude. Leading the AI revolution.
               </p>
             </motion.div>
           </div>
