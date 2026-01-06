@@ -22,9 +22,10 @@ const ResumeSection = () => {
       
       // Create a mock PDF download
       const link = document.createElement('a');
-      link.href = '#'; // In a real app, this would be the PDF URL
-      link.download = 'Miles_Morales_Resume.pdf';
-      // link.click(); // Uncomment in production
+      link.href = 'https://customer-assets.emergentagent.com/job_spider-code/artifacts/w2uj344i_Amit%20Lulla%20Resume%20-26.pdf';
+      link.download = 'Amit_Lulla_Resume.pdf';
+      link.target = '_blank';
+      link.click();
     }, 1500);
   };
 
