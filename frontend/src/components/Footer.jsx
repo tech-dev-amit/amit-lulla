@@ -57,6 +57,10 @@ const Footer = () => {
               <h4 className="text-white font-bold mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Connect
               </h4>
+              <div className="mb-4 text-gray-400">
+                <p className="mb-2">{personalInfo.phone}</p>
+                <p>{personalInfo.location}</p>
+              </div>
               <div className="flex gap-4">
                 <motion.a
                   href={personalInfo.github}
